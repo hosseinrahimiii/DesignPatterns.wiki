@@ -1,6 +1,7 @@
 ## Design patterns are solutions to common problems that software developers faced during software development.
 
 Types of Software Design Patterns:
+
 •	Creational Design Pattern
 •	Structural Design Pattern
 •	Behavioral Design Pattern
