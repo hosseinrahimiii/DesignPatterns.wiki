@@ -1,18 +1,17 @@
 ## Design patterns are solutions to common problems that software developers faced during software development.
 
 Types of Software Design Patterns:
+* Creational Design Pattern
+* Structural Design Pattern
+* Behavioral Design Pattern
 
-•	Creational Design Pattern
-•	Structural Design Pattern
-•	Behavioral Design Pattern
-
-Creational Design Patterns
-0.	Simple Factory
-1.	Factory Method
-2.	Abstract Factory
-3.	Singleton
-4.	Builder
-5.	Prototype
+Creational Design Patterns:
+0. Simple Factory
+1. Factory Method
+2. Abstract Factory
+3. Singleton
+4. Builder
+5. Prototype
 
 Structural Design Patterns
 1.	Facade
