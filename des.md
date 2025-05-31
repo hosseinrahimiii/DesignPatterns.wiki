@@ -1,9 +1,9 @@
 ## Design patterns are solutions to common problems that software developers faced during software development.
 
 Types of Software Design Patterns:
-* •	Creational Design Pattern
-* •	Structural Design Pattern
-* •	Behavioral Design Pattern
+•	Creational Design Pattern
+•	Structural Design Pattern
+•	Behavioral Design Pattern
 
 Creational Design Patterns
 0.	Simple Factory
@@ -34,6 +34,7 @@ Behavioral Design Patterns
 9.	Visitor
 10.	 Interpreter
 11.	 State
+
 These are a set of guidelines to help us organize our apps to be easier to understand, thus becoming more maintainable and flexible.
 
 Keep in mind that overuse of design patterns can lead to overengineered code.
