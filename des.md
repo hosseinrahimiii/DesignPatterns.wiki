@@ -6,6 +6,7 @@ Types of Software Design Patterns:
 * Behavioral Design Pattern
 
 Creational Design Patterns:
+
 0. Simple Factory
 1. Factory Method
 2. Abstract Factory
@@ -14,13 +15,13 @@ Creational Design Patterns:
 5. Prototype
 
 Structural Design Patterns
-1.	Facade
-2.	Adapter
-3.	Bridge
-4.	Composite
-5.	Decorator
-6.	Flyweight
-7.	Proxy
+1. Facade
+2. Adapter
+3. Bridge
+4. Composite
+5. Decorator
+6. Flyweight
+7. Proxy
 
 Behavioral Design Patterns
 1.	Observer
